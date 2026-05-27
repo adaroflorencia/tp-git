@@ -41,6 +41,53 @@ h1 {
   margin: 20px;
 }
 
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 30px auto;
+  max-width: 500px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.list li {
+  background-color: #f0f7ff;
+  color: #0f4c81;
+  margin: 0;
+  padding: 16px 24px;
+  border-radius: 8px; 
+  border: 1px solid #cce0ff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.list li::after {
+  content: "→";
+  font-size: 1.2rem;
+  color: #8bb4e5;
+  transition: transform 0.3s ease;
+}
+
+
+.list li:hover {
+  background-color: #0f4c81;
+  color: white;
+  border-color: #0f4c81;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(15, 76, 129, 0.2); 
+}
+
+.list li:hover::after {
+  color: white;
+  transform: translateX(5px);
+}
+
 .footer {
   padding: 1.5rem 2rem;
   background-color: #f8fafc;
